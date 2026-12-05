@@ -1,0 +1,17 @@
+{
+  "name": "fe-4177-p",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hello-pangea/dnd": "^18.0.1",
+    "nanoid": "^6.0.2",
+    "styled-components": "^6.7.0"
+  }
+}
